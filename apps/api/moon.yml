@@ -1,0 +1,8 @@
+language: python
+
+tasks:
+  run:
+    command: python main.py
+
+  test:
+    command: pytest test_main.py
